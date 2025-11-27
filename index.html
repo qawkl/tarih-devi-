@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Büyük İskender — Kısa, Samimi Site</title>
+  <style>
+    :root{--bg:#160026;--accent:#9b4dff;--card:#1a0a22;--muted:#cebdf0;--white:#f7f5fb}
+    *{box-sizing:border-box}
+    body{margin:0; font-family:Inter, system-ui; background:linear-gradient(180deg,#160026,#0b0014); color:var(--white);}
+    header{padding:36px 20px;text-align:center;border-bottom:4px solid rgba(91,43,138,0.12)}
+    header h1{margin:0;font-size:32px;letter-spacing:0.6px}
+    header p{margin:6px 0 0;color:var(--muted)}
+    .wrap{max-width:980px;margin:28px auto;padding:0 18px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.6)}
+    .side .mini{font-size:14px;color:var(--muted);margin-bottom:12px}
+    .timeline{list-style:none;padding:0;margin:0}
+    .timeline li{padding:10px 0;border-left:3px solid rgba(91,43,138,0.12);margin-left:12px;padding-left:16px}
+    h2{color:var(--accent);margin-top:0}
+    img.portrait{max-width:100%;border-radius:8px;display:block;margin:10px 0}
+    .quote{font-style:italic;color:#dcd0ff;border-left:4px solid rgba(91,43,138,0.25);padding:10px 12px;background:rgba(91,43,138,0.02);}
+    footer{margin-top:28px;padding:18px;text-align:center;color:var(--muted)}
+    .sources{font-size:13px;color:var(--muted);line-height:1.5}
+    .battle-list{display:flex;flex-direction:column;gap:8px}
+    .crit{background:#160617;padding:12px;border-radius:8px;color:#ffdfe9}
+    /* small screens */
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.side{order:2}}
+    .signature{position:fixed;right:18px;bottom:18px;background:linear-gradient(180deg,var(--accent),#3b1470);padding:10px 14px;border-radius:14px;font-weight:600;box-shadow:0 6px 20px rgba(59,20,112,0.45)}
+    .signature small{display:block;font-weight:400;font-size:12px;color:rgba(255,255,255,0.85)}
+    a{color:var(--accent);text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Büyük İskender</h1>
+    
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <section class="card main">
+        <h2>Hayatı — Daha Yakından</h2>
+        <p>İskender, MÖ 356'da Pella’da dünyaya geliyor; daha çocukken bile enerjisi yüksek, meraklı ve hırslı biri olarak anlatılıyor. Babası II. Philip güçlü bir kraldı; annesi Olympias ise güçlü bir kişilik olarak anlatılır. Genç yaşta MÖ 336'da tahta geçti ve on yılın biraz üzerinde sürede Pers İmparatorluğu'nu fethederek Yunan dünyası dışına büyük bir imparatorluk kurdu.</p>
+
+        <img class="portrait" src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Alexander_the_Great_mosaic.jpg" alt="Alexander mosaic">
+
+        <h2>Önemli Fetihler & Zaman Çizelgesi</h2>
+        <ul class="timeline">
+          <li><strong>MÖ 356</strong> — Doğum, Pella.</li>
+          <li><strong>MÖ 336</strong> — Tahta çıkış; iç düzeni sağlaması.</li>
+          <li><strong>MÖ 334</strong> — Anadolu'ya geçiş; Granikos Meydan Savaşı.</li>
+          <li><strong>MÖ 333</strong> — Issos; Darius III ile çarpışma.</li>
+          <li><strong>MÖ 331</strong> — Gaugamela; Pers İmparatorluğu'nun çöküşü.</li>
+          <li><strong>MÖ 330–326</strong> — İran içleri; Mısır'da MÖ 332'd eFetih ve İskenderiye'nin temelleri.</li>
+          <li><strong>MÖ 326</strong> — Hint nehirlerine kadar ilerleme; Hydaspes Savaşı.</li>
+          <li><strong>MÖ 323</strong> — Babil'de ani ölüm (kısa hastalık).</li>
+        </ul>
+
+        <h2>Askeri Taktikleri</h2>
+        <p>İskender, ağır süvari (hetairoi) ve falanksı koordineli kullanması, düşman merkezine odaklanıp kanatları kırmak gibi hamleleriyle öne çıkar. Lazer-like (hedefe kilitlenmiş) saldırılar, sürpriz çevresel manevralar ve hızlı lojistik ile birleştiğinde ordusunu çok daha etkin kıldı.</p>
+
+        <h2>Önemli Savaşlar</h2>
+        <div class="battle-list">
+          <div>Granikos (MÖ 334) — Askeri inisiyatifin ilk büyük gösterisi.</div>
+          <div>Issos (MÖ 333) — Darius ile yüzleşme; moral & stratejik galibiyet.</div>
+          <div>Gaugamela (MÖ 331) — Pers ordusunun kırılması; imparatorluğun kapısının açılması.</div>
+          <div>Hydaspes (MÖ 326) — Hint alt kıtasında karşılaşılan zorlu savaş.</div>
+        </div>
+
+        <h2>Kültürel ve Politik Politikaları</h2>
+        <p>İskender, fethettiği bölgelerde Yunan kültürünü yayarken yerel yöneticilerle evlilik ve bürokrasi karışımlarıyla (örneğin Pers saray geleneklerinden bazı unsurları benimseme) yeni bir Hellenistik sentez oluşturdu. Şehir kurma (İskenderiye gibi) ve yerleşik yönetim mimarisi onun mirasının somut yanlarıdır.</p>
+
+        <h2>Kısa Eleştirel Bakış</h2>
+        <div class="crit">
+          <p>İskender'in imparatorluğu kısa sürede dağılmıştır; ardılları arasında kalıcı yönetim inşa edilememiştir. Ayrıca bazı kaynaklar onun otoriter ve bazen zalim tarafını da kaydeder — modern tarihçiler hem askeri dehasını hem de imparatorluğun sürdürülebilirliği konusundaki eksiklikleri tartışır.</p>
+        </div>
+
+        <h2>Bir Sözü</h2>
+        <p class="quote">"Asla yeni bir yolculuğu bırakmam, yorulduğumda bile daha ileriye bakarım." <small>(tarihî kaynaklarda aktarılan ruh hâli özeti)</small></p>
+
+        <h2>Hızlı, Küçük Bilgiler</h2>
+        <ul>
+          <li>İskender atı 'Bucephalus' ile özdeşleşmiştir.</li>
+          <li>Mısır'da firavun olarak karşılandı; İskenderiye onun adını taşır.</li>
+        </ul>
+
+        <h2>Belgesel</h2>
+        <p>Yüksek kaliteli bir belgesel: <a href="https://youtu.be/ZavpiyZVfec" target="_blank" rel="noopener">Gizemli Dosyalar Büyük İskender Belgeseli - Türkçe Dublaj</a></p>
+
+      </section>
+
+      <aside class="side">
+        <div class="card">
+          <div class="mini">Zaman Çizelgesi (kısa)</div>
+          <ol class="timeline">
+            <li><strong>356</strong> Doğum</li>
+            <li><strong>336</strong> Tahta çıkış</li>
+            <li><strong>334</strong> Anadolu seferi</li>
+            <li><strong>331</strong> Gaugamela</li>
+            <li><strong>323</strong> Ölüm, Babil</li>
+          </ol>
+        </div>
+
+        <div style="height:12px"></div>
+
+        <div class="card">
+          <h3>Kısa Kaynaklar</h3>
+          <div class="sources">
+            • • UTexas.edu — Antik Tarih Arşivleri (Alexander the Great)
+            • Loc.gov — Library of Congress tarih kayıtları<br>
+            • Plutarch (çeviriler) — klasik anlatılar<br>
+            • Üniversite kaynakları & akademik makaleler — taktik ve lojistik analizleri
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="card">
+      <div style="text-align:left">
+        <h3>Kısa Kaynakça</h3>
+        <ul class="sources">
+          <li>UTexas.edu — Antik Tarih Arşivleri</li>
+          <li>Plutarch — Life of Alexander (çeviri)</li>
+          <li>LOC.gov — Library of Congress Tarih Dokümanları</li>
+          <li>BBC belgeseli (YouTube)</li>
+        </ul>
+      </div>
+    </footer>
+
+  </main>
+
+  <div class="signature">Hazırlayan: <strong>Eymen Yasir Salmaz</strong><small> 9/A — 240</small></div>
+
+</body>
+</html>
